@@ -1,0 +1,6 @@
+physical maximal sets = rotated unions: 1722
+matched exterior fibers: 4655 solid pins: 1272
+wrong all-odd freezing rejected in 518 fibers
+distance-three tests: 18 distance-two failures: 9
+one-cell changes with matching pinned lists: 9
+minimum restricted 3x1 strip gap in (0.404661,0.404662]; upper test fails at [(3, 3)]
